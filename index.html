@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+      name="description"
+      content="EbreTech ofrece soporte informático, mantenimiento de ordenadores y asistencia técnica en el Montsià y alrededores."
+    />
+
+    <title>EbreTech | Soporte Informático</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- CABECERA -->
+    <header class="header">
+      <nav class="navbar container">
+        <a href="#" class="logo"> EBRE<span>TECH</span> </a>
+
+        <ul class="nav-links" aria-label="Navegación principal" data-i18n-aria-label="navLabel">
+          <li><a href="#inicio" data-i18n="navHome">Inicio</a></li>
+          <li><a href="#servicios" data-i18n="navServices">Servicios</a></li>
+          <li><a href="#sobre-mi" data-i18n="navAbout">Sobre mí</a></li>
+          <li><a href="#contacto" data-i18n="navContact">Contacto</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <button class="language-toggle" id="language-toggle" type="button" aria-label="Canviar a català">
+            Català
+          </button>
+          <a href="#contacto" class="btn btn-small" data-i18n="requestHelp">Solicitar asistencia</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- PRESENTACIÓN -->
+      <section id="inicio" class="hero">
+        <div class="container hero-content">
+          <p class="eyebrow" data-i18n="heroEyebrow">SOPORTE INFORMÁTICO · MONTSIÀ</p>
+
+          <h1>
+            <span class="hero-title-line" data-i18n="heroTitleFirst">Tecnología que funciona.</span><br />
+            <span data-i18n="heroTitleSecond">Soporte que responde.</span>
+          </h1>
+
+          <p class="hero-description" data-i18n="heroDescription">
+            Soluciones informáticas para particulares, autónomos y pequeños
+            negocios. Asistencia técnica cercana y sin complicaciones.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#contacto" class="btn" data-i18n="getQuote">Solicitar presupuesto</a>
+
+            <a href="#servicios" class="btn btn-outline" data-i18n="viewServices">Ver servicios</a>
+          </div>
+
+          <p class="availability" data-i18n="availability">
+            ● Atención en el Montsià y alrededores · Soporte remoto
+          </p>
+        </div>
+      </section>
+
+      <!-- SERVICIOS -->
+      <section id="servicios" class="services section">
+        <div class="container">
+          <p class="eyebrow" data-i18n="servicesEyebrow">QUÉ PUEDO HACER POR TI</p>
+
+          <h2 data-i18n="servicesTitle">Servicios informáticos</h2>
+
+          <p class="section-description" data-i18n="servicesDescription">
+            Ayuda técnica para mantener tus equipos funcionando correctamente.
+          </p>
+
+          <div class="service-grid">
+            <article class="service-card">
+              <img
+                class="service-image"
+                src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80"
+                alt="Componentes electrónicos de un equipo informático"
+                data-i18n-alt="supportAlt"
+                loading="lazy"
+                decoding="async"
+              />
+              <h3 data-i18n="supportTitle">Soporte técnico</h3>
+              <p data-i18n="supportDescription">
+                Diagnóstico y resolución de problemas informáticos y de Windows.
+              </p>
+            </article>
+
+            <article class="service-card">
+              <img
+                class="service-image"
+                src="https://images.unsplash.com/photo-1581092921461-eab62e97a780?auto=format&fit=crop&w=900&q=80"
+                alt="Técnico revisando y manteniendo un equipo"
+                data-i18n-alt="maintenanceAlt"
+                loading="lazy"
+                decoding="async"
+              />
+              <h3 data-i18n="maintenanceTitle">Mantenimiento</h3>
+              <p data-i18n="maintenanceDescription">Configuración, actualizaciones y optimización de equipos.</p>
+            </article>
+
+            <article class="service-card">
+              <img
+                class="service-image"
+                src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=900&q=80"
+                alt="Armario de servidores para redes y conectividad"
+                data-i18n-alt="networkAlt"
+                loading="lazy"
+                decoding="async"
+              />
+              <h3 data-i18n="networkTitle">Redes y conectividad</h3>
+              <p data-i18n="networkDescription">
+                Configuración de Wi-Fi, redes locales y dispositivos
+                periféricos.
+              </p>
+            </article>
+
+            <article class="service-card">
+              <img
+                class="service-image"
+                src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=80"
+                alt="Ordenador portátil preparado para asistencia remota"
+                data-i18n-alt="remoteAlt"
+                loading="lazy"
+                decoding="async"
+              />
+              <h3 data-i18n="remoteTitle">Asistencia remota</h3>
+              <p data-i18n="remoteDescription">Ayuda técnica a distancia mediante conexión autorizada.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- SOBRE MÍ -->
+      <section id="sobre-mi" class="about section">
+        <div class="container">
+          <p class="eyebrow" data-i18n="aboutEyebrow">SOBRE EBRETECH</p>
+
+          <h2 data-i18n="aboutTitle">Informática clara y cercana.</h2>
+
+          <p data-i18n="aboutParagraphOne">
+            EbreTech nace con la idea de ofrecer soporte informático
+            independiente, accesible y adaptado a las necesidades de
+            particulares y pequeños negocios.
+          </p>
+
+          <p data-i18n="aboutParagraphTwo">
+            Formación en Sistemas Microinformáticos y Redes, con interés en
+            sistemas, mantenimiento y resolución de incidencias.
+          </p>
+        </div>
+      </section>
+
+      <!-- CONTACTO -->
+      <section id="contacto" class="contact section">
+        <div class="container">
+          <p class="eyebrow" data-i18n="contactEyebrow">CONTACTO</p>
+
+          <h2 data-i18n="contactTitle">¿Necesitas ayuda informática?</h2>
+
+          <p class="contact-description" data-i18n="contactDescription">Explícame qué necesitas y hablamos de cómo solucionarlo.</p>
+
+          <div class="contact-options">
+            <form class="contact-form" id="contact-form">
+              <label for="contact-name" data-i18n="nameLabel">Nombre</label>
+              <input id="contact-name" name="name" type="text" autocomplete="name" required />
+
+              <label for="contact-email" data-i18n="emailLabel">Correo electrónico</label>
+              <input id="contact-email" name="email" type="email" autocomplete="email" required />
+
+              <label for="contact-message" data-i18n="messageLabel">¿En qué puedo ayudarte?</label>
+              <textarea id="contact-message" name="message" rows="5" required></textarea>
+
+              <button type="submit" class="btn" data-i18n="sendMessage">Enviar mensaje</button>
+              <p class="form-note" data-i18n="formNote">Se abrirá tu aplicación de correo para enviar el mensaje.</p>
+            </form>
+
+            <a
+              href="https://wa.me/34601186872"
+              class="btn whatsapp-button"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-i18n="whatsappButton"
+            >Contactar por WhatsApp</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="footer">
+      <div class="container">
+        <p data-i18n="footerCopyright">© 2026 EbreTech · Soporte Informático</p>
+        <p data-i18n="footerLocation">Montsià y alrededores · Asistencia remota</p>
+      </div>
+    </footer>
+    <script>
+      const translations = {
+        es: {
+          navLabel: "Navegación principal", navHome: "Inicio", navServices: "Servicios",
+          navAbout: "Sobre mí", navContact: "Contacto", requestHelp: "Solicitar asistencia",
+          heroEyebrow: "SOPORTE INFORMÁTICO · MONTSIÀ", heroTitleFirst: "Tecnología que funciona.",
+          heroTitleSecond: "Soporte que responde.",
+          heroDescription: "Soluciones informáticas para particulares, autónomos y pequeños negocios. Asistencia técnica cercana y sin complicaciones.",
+          getQuote: "Solicitar presupuesto", viewServices: "Ver servicios",
+          availability: "● Atención en el Montsià y alrededores · Soporte remoto",
+          servicesEyebrow: "QUÉ PUEDO HACER POR TI", servicesTitle: "Servicios informáticos",
+          servicesDescription: "Ayuda técnica para mantener tus equipos funcionando correctamente.",
+          supportAlt: "Componentes electrónicos de un equipo informático", supportTitle: "Soporte técnico",
+          supportDescription: "Diagnóstico y resolución de problemas informáticos y de Windows.",
+          maintenanceAlt: "Técnico revisando y manteniendo un equipo", maintenanceTitle: "Mantenimiento",
+          maintenanceDescription: "Configuración, actualizaciones y optimización de equipos.",
+          networkAlt: "Armario de servidores para redes y conectividad", networkTitle: "Redes y conectividad",
+          networkDescription: "Configuración de Wi-Fi, redes locales y dispositivos periféricos.",
+          remoteAlt: "Ordenador portátil preparado para asistencia remota", remoteTitle: "Asistencia remota",
+          remoteDescription: "Ayuda técnica a distancia mediante conexión autorizada.",
+          aboutEyebrow: "SOBRE EBRETECH", aboutTitle: "Informática clara y cercana.",
+          aboutParagraphOne: "EbreTech nace con la idea de ofrecer soporte informático independiente, accesible y adaptado a las necesidades de particulares y pequeños negocios.",
+          aboutParagraphTwo: "Formación en Sistemas Microinformáticos y Redes, con interés en sistemas, mantenimiento y resolución de incidencias.",
+          contactEyebrow: "CONTACTO", contactTitle: "¿Necesitas ayuda informática?",
+          contactDescription: "Explícame qué necesitas y hablamos de cómo solucionarlo.",
+          nameLabel: "Nombre", emailLabel: "Correo electrónico", messageLabel: "¿En qué puedo ayudarte?",
+          sendMessage: "Enviar mensaje", formNote: "Se abrirá tu aplicación de correo para enviar el mensaje.",
+          whatsappButton: "Contactar por WhatsApp", footerCopyright: "© 2026 EbreTech · Soporte Informático",
+          footerLocation: "Montsià y alrededores · Asistencia remota", languageToggle: "Català",
+          languageToggleLabel: "Cambiar idioma a catalán", pageTitle: "EbreTech | Soporte Informático",
+          metaDescription: "EbreTech ofrece soporte informático, mantenimiento de ordenadores y asistencia técnica en el Montsià y alrededores.",
+          emailSubject: "Consulta desde la web de EbreTech", emailName: "Nombre",
+          emailAddress: "Correo electrónico", emailMessage: "Mensaje"
+        },
+        ca: {
+          navLabel: "Navegació principal", navHome: "Inici", navServices: "Serveis",
+          navAbout: "Sobre mi", navContact: "Contacte", requestHelp: "Demanar assistència",
+          heroEyebrow: "SUPORT INFORMÀTIC · MONTSIÀ", heroTitleFirst: "Tecnologia que funciona.",
+          heroTitleSecond: "Suport que respon.",
+          heroDescription: "Solucions informàtiques per a particulars, autònoms i petits negocis. Assistència tècnica propera i sense complicacions.",
+          getQuote: "Demanar pressupost", viewServices: "Veure serveis",
+          availability: "● Atenció al Montsià i rodalia · Suport remot",
+          servicesEyebrow: "QUÈ PUC FER PER TU", servicesTitle: "Serveis informàtics",
+          servicesDescription: "Ajuda tècnica per mantenir els teus equips en bon funcionament.",
+          supportAlt: "Components electrònics d'un equip informàtic", supportTitle: "Suport tècnic",
+          supportDescription: "Diagnòstic i resolució de problemes informàtics i de Windows.",
+          maintenanceAlt: "Tècnic revisant i mantenint un equip", maintenanceTitle: "Manteniment",
+          maintenanceDescription: "Configuració, actualitzacions i optimització d'equips.",
+          networkAlt: "Armari de servidors per a xarxes i connectivitat", networkTitle: "Xarxes i connectivitat",
+          networkDescription: "Configuració de Wi-Fi, xarxes locals i dispositius perifèrics.",
+          remoteAlt: "Ordinador portàtil preparat per a l'assistència remota", remoteTitle: "Assistència remota",
+          remoteDescription: "Ajuda tècnica a distància mitjançant una connexió autoritzada.",
+          aboutEyebrow: "SOBRE EBRETECH", aboutTitle: "Informàtica clara i propera.",
+          aboutParagraphOne: "EbreTech neix amb la idea d'oferir suport informàtic independent, accessible i adaptat a les necessitats de particulars i petits negocis.",
+          aboutParagraphTwo: "Formació en Sistemes Microinformàtics i Xarxes, amb interès en sistemes, manteniment i resolució d'incidències.",
+          contactEyebrow: "CONTACTE", contactTitle: "Necessites ajuda informàtica?",
+          contactDescription: "Explica'm què necessites i parlarem de com solucionar-ho.",
+          nameLabel: "Nom", emailLabel: "Correu electrònic", messageLabel: "En què et puc ajudar?",
+          sendMessage: "Enviar missatge", formNote: "S'obrirà la teva aplicació de correu per enviar el missatge.",
+          whatsappButton: "Contactar per WhatsApp", footerCopyright: "© 2026 EbreTech · Suport Informàtic",
+          footerLocation: "Montsià i rodalia · Assistència remota", languageToggle: "Castellano",
+          languageToggleLabel: "Canviar a castellà", pageTitle: "EbreTech | Suport Informàtic",
+          metaDescription: "EbreTech ofereix suport informàtic, manteniment d'ordinadors i assistència tècnica al Montsià i rodalia.",
+          emailSubject: "Consulta des del web d'EbreTech", emailName: "Nom",
+          emailAddress: "Correu electrònic", emailMessage: "Missatge"
+        }
+      };
+
+      const languageToggle = document.querySelector("#language-toggle");
+      const contactForm = document.querySelector("#contact-form");
+      const recipientEmail = "solooxo0@gmail.com";
+      let currentLanguage = "es";
+
+      function setLanguage(language) {
+        currentLanguage = language;
+        const content = translations[language];
+        document.documentElement.lang = language;
+        document.title = content.pageTitle;
+        document.querySelector('meta[name="description"]').setAttribute("content", content.metaDescription);
+
+        document.querySelectorAll("[data-i18n]").forEach((element) => {
+          element.textContent = content[element.dataset.i18n];
+        });
+        document.querySelectorAll("[data-i18n-alt]").forEach((element) => {
+          element.alt = content[element.dataset.i18nAlt];
+        });
+        document.querySelectorAll("[data-i18n-aria-label]").forEach((element) => {
+          element.setAttribute("aria-label", content[element.dataset.i18nAriaLabel]);
+        });
+
+        languageToggle.textContent = content.languageToggle;
+        languageToggle.setAttribute("aria-label", content.languageToggleLabel);
+        document.querySelector(".whatsapp-button").href =
+          `https://wa.me/34601186872?text=${encodeURIComponent(content.emailSubject)}`;
+      }
+
+      languageToggle.addEventListener("click", () => {
+        setLanguage(currentLanguage === "es" ? "ca" : "es");
+      });
+
+      contactForm.addEventListener("submit", (event) => {
+        event.preventDefault();
+        const content = translations[currentLanguage];
+        const formData = new FormData(contactForm);
+        const body = [
+          `${content.emailName}: ${formData.get("name")}`,
+          `${content.emailAddress}: ${formData.get("email")}`,
+          "",
+          `${content.emailMessage}:`,
+          formData.get("message")
+        ].join("\n");
+        window.location.href =
+          `mailto:${recipientEmail}?subject=${encodeURIComponent(content.emailSubject)}&body=${encodeURIComponent(body)}`;
+      });
+
+      setLanguage(currentLanguage);
+    </script>
+  </body>
+</html>
